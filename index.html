@@ -22,12 +22,13 @@ header{background:var(--hero);color:#F6F1E6;overflow:hidden}
 header .in{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;padding-block:56px}
 header svg{width:min(100%,420px);justify-self:center;display:block}
 h1{font-size:clamp(44px,7vw,68px);line-height:1.15;margin:0 0 8px}
-header p{margin:0 0 24px;max-width:34em}
+header p{margin:0;max-width:34em}
 .lead{font-size:20px}
 .btn{display:inline-block;background:var(--btn);color:var(--btnink);font-weight:700;font-size:20px;text-decoration:none;padding:13px 32px;border-radius:14px}
 .btn:hover{filter:brightness(1.06)}
 a:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
-header .meta{margin:14px 0 0;font-size:15px}
+.get{background:var(--hero);color:#F6F1E6;text-align:center;padding-block:48px}
+.get .meta{margin:14px 0 0;font-size:15px}
 section{padding-block:40px}
 h2{color:var(--head);font-size:28px;line-height:1.3;margin:0 0 14px}
 .note{background:var(--note)}
@@ -35,7 +36,7 @@ h2{color:var(--head);font-size:28px;line-height:1.3;margin:0 0 14px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
 ul,ol{margin:0;padding-inline-start:24px}li{margin-bottom:10px}li::marker{color:var(--gold);font-weight:700}
 main a{color:var(--head)}
-.love{background:var(--note);text-align:center;padding-block:52px}
+.love{text-align:center;padding-block:52px}
 .love .in{max-width:680px}
 .love svg{width:52px;display:block;margin:0 auto 10px}
 .love h2{color:var(--gold);font-size:18px;font-weight:500;margin:0 0 18px}
@@ -54,13 +55,19 @@ footer p{margin:0 0 6px}footer a{color:inherit}
   <div>
     <h1>آية وعمل</h1>
     <p class="lead">آية تقرؤها، ومعنى تفهمه، ودرس تتعلمه، وعمل تطبقه في يومك.</p>
-    <!-- New build: change the file name, version, size and date on this page. -->
-    <a class="btn" id="download" href="DailyAyah-0.1.0.apk" download>تحميل التطبيق لأندرويد</a>
-    <p class="meta">الإصدار <bdi>0.1.0</bdi> · <bdi>65</bdi> ميجابايت · أندرويد <bdi>7.0</bdi> أو أحدث · <bdi>18</bdi> ديسمبر <bdi>2026</bdi></p>
   </div>
   <svg viewBox="12 12 76 76" aria-hidden="true"><g fill="var(--petal)"><circle cx="78" cy="50" r="7.5"/><circle cx="74.25" cy="64" r="7.5"/><circle cx="64" cy="74.25" r="7.5"/><circle cx="50" cy="78" r="7.5"/><circle cx="36" cy="74.25" r="7.5"/><circle cx="25.75" cy="64" r="7.5"/><circle cx="22" cy="50" r="7.5"/><circle cx="25.75" cy="36" r="7.5"/><circle cx="36" cy="25.75" r="7.5"/><circle cx="50" cy="22" r="7.5"/><circle cx="64" cy="25.75" r="7.5"/><circle cx="74.25" cy="36" r="7.5"/><circle cx="50" cy="50" r="27"/></g><circle cx="50" cy="50" r="20" fill="var(--core)"/><path d="M50 64V47" stroke="var(--leaf)" stroke-width="3" stroke-linecap="round"/><path d="M50 54C42.5 53.5 39 47.5 39 41C46 41 50 46 50 54ZM50 49C57.5 48.5 61 42.5 61 36C54 36 50 41 50 49Z" fill="var(--leaf)"/></svg>
 </div></header>
 <main>
+  <section class="love" id="dedication"><div class="in">
+    <svg viewBox="12 12 76 76" aria-hidden="true"><g fill="var(--gold)"><circle cx="78" cy="50" r="7.5"/><circle cx="74.25" cy="64" r="7.5"/><circle cx="64" cy="74.25" r="7.5"/><circle cx="50" cy="78" r="7.5"/><circle cx="36" cy="74.25" r="7.5"/><circle cx="25.75" cy="64" r="7.5"/><circle cx="22" cy="50" r="7.5"/><circle cx="25.75" cy="36" r="7.5"/><circle cx="36" cy="25.75" r="7.5"/><circle cx="50" cy="22" r="7.5"/><circle cx="64" cy="25.75" r="7.5"/><circle cx="74.25" cy="36" r="7.5"/><circle cx="50" cy="50" r="27"/></g><circle cx="50" cy="50" r="20" fill="var(--bg)"/><path d="M50 64V47" stroke="var(--head)" stroke-width="3" stroke-linecap="round"/><path d="M50 54C42.5 53.5 39 47.5 39 41C46 41 50 46 50 54ZM50 49C57.5 48.5 61 42.5 61 36C54 36 50 41 50 49Z" fill="var(--head)"/></svg>
+    <h2>بصمة حب</h2>
+    <p class="to">إلى أبي، رحمه الله</p>
+    <p class="for">هذا العمل إهداء لروح أبي</p>
+    <p>أسأل الله أن يجعل كل علمٍ نافع، وكل آية تُتلى، وكل خير ينتفع به أحد من هذا العمل، في ميزان حسناته.</p>
+    <p class="miss">أبي، لم تغب عن قلبي، وما زلت أذكرك في دعائي.</p>
+    <p class="from">ابنتك تذكرك وتشتاق إليك كثيراً.</p>
+  </div></section>
   <section class="note"><div class="in">
     <h2>قبل أن تحمّل</h2>
     <p>في هذا الإصدار محتوى سبعة أيام.</p>
@@ -71,7 +78,7 @@ footer p{margin:0 0 6px}footer a{color:inherit}
       <h2>طريقة التثبيت</h2>
       <ol>
         <li>افتح هذه الصفحة في متصفح Chrome على هاتفك. قد لا يعمل التحميل من داخل واتساب أو فيسبوك.</li>
-        <li>اضغط «تحميل التطبيق لأندرويد»، ثم افتح الملف بعد اكتمال تحميله.</li>
+        <li>اضغط «تحميل التطبيق لأندرويد» في آخر الصفحة، ثم افتح الملف بعد اكتمال تحميله.</li>
         <li>إذا طلب الهاتف السماح بالتثبيت من هذا المصدر، فاسمح به للمتصفح ثم ارجع وأكمل.</li>
         <li>قد يعرض Google Play Protect تنبيهاً لأن التطبيق من خارج المتجر. اقرأه ثم قرّر.</li>
         <li>بعد التثبيت يمكنك إلغاء ذلك السماح من إعدادات الهاتف.</li>
@@ -87,14 +94,10 @@ footer p{margin:0 0 6px}footer a{color:inherit}
       </ul>
     </div>
   </div></section>
-  <section class="love" id="dedication"><div class="in">
-    <svg viewBox="12 12 76 76" aria-hidden="true"><g fill="var(--gold)"><circle cx="78" cy="50" r="7.5"/><circle cx="74.25" cy="64" r="7.5"/><circle cx="64" cy="74.25" r="7.5"/><circle cx="50" cy="78" r="7.5"/><circle cx="36" cy="74.25" r="7.5"/><circle cx="25.75" cy="64" r="7.5"/><circle cx="22" cy="50" r="7.5"/><circle cx="25.75" cy="36" r="7.5"/><circle cx="36" cy="25.75" r="7.5"/><circle cx="50" cy="22" r="7.5"/><circle cx="64" cy="25.75" r="7.5"/><circle cx="74.25" cy="36" r="7.5"/><circle cx="50" cy="50" r="27"/></g><circle cx="50" cy="50" r="20" fill="var(--note)"/><path d="M50 64V47" stroke="var(--head)" stroke-width="3" stroke-linecap="round"/><path d="M50 54C42.5 53.5 39 47.5 39 41C46 41 50 46 50 54ZM50 49C57.5 48.5 61 42.5 61 36C54 36 50 41 50 49Z" fill="var(--head)"/></svg>
-    <h2>بصمة حب</h2>
-    <p class="to">إلى أبي، رحمه الله</p>
-    <p class="for">هذا العمل إهداء لروح أبي</p>
-    <p>أسأل الله أن يجعل كل علمٍ نافع، وكل آية تُتلى، وكل خير ينتفع به أحد من هذا العمل، في ميزان حسناته.</p>
-    <p class="miss">أبي، لم تغب عن قلبي، وما زلت أذكرك في دعائي. وحشتني كثيرًا.</p>
-    <p class="from">ابنتك تذكرك وتشتاق إليك كثيراً.</p>
+  <section class="get"><div class="in">
+    <!-- New build: change the file name, version, size and date on this page. -->
+    <a class="btn" id="download" href="DailyAyah-0.1.0.apk" download>تحميل التطبيق لأندرويد</a>
+    <p class="meta">الإصدار <bdi>0.1.0</bdi> · <bdi>65</bdi> ميجابايت · أندرويد <bdi>7.0</bdi> أو أحدث · <bdi>18</bdi> ديسمبر <bdi>2026</bdi></p>
   </div></section>
 </main>
 <footer><div class="in" style="padding-top:20px">
