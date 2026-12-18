@@ -97,5 +97,23 @@ footer p{margin:0 0 6px}footer a{color:inherit}
 <footer><div class="in" style="padding-top:20px">
   <p>نص القرآن من <a href="https://tanzil.net">مشروع تنزيل</a>. نصوص التفسير من <a href="https://quranpedia.net">Quranpedia</a>. التلاوات من <a href="https://quran.foundation">Quran Foundation</a>.</p>
 </div></footer>
+<script>
+// Private count of visits and download presses. No cookies; never blocks the download.
+(function () {
+  if (location.hostname !== 'rehab-ashraf.github.io' || navigator.webdriver) return;
+  function count(path, title, isEvent) {
+    try {
+      var url = 'https://daily-ayah.goatcounter.com/count?p=' + encodeURIComponent(path) +
+        '&t=' + encodeURIComponent(title) + (isEvent ? '&e=true' : '') +
+        '&rnd=' + Math.random().toString(36).slice(2, 7);
+      if (!navigator.sendBeacon || !navigator.sendBeacon(url)) new Image().src = url;
+    } catch (e) {}
+  }
+  count('/daily-ayah/', 'Page visits', false);
+  document.getElementById('download').addEventListener('click', function () {
+    count('download-apk', 'Download button', true);
+  });
+})();
+</script>
 </body>
 </html>
